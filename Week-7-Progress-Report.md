@@ -1,0 +1,1 @@
+This is the wiki page for week 7's progress documentation 
